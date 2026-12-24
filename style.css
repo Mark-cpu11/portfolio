@@ -16,7 +16,6 @@ h2 { font-size: 34px; margin: 0 0 12px; }
 p { margin: 0 0 14px; max-width: 60ch; }
 a { color: var(--burgundy); }
 .big { font-size: 22px; }
-.todo { margin-bottom: 12px; outline: 2px dashed var(--burgundy); outline-offset: 3px; }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 
 /* Menu */
@@ -31,6 +30,9 @@ nav a.active { background: var(--gold); color: var(--black); font-weight: 600; }
 .page { display: none; scroll-margin-top: 300px; padding: 56px 5vw; max-width: 1280px; margin: auto; }
 .page.show { display: block; }
 .columns { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 56px; }
+.two article { border-top: 10px solid var(--burgundy); padding-top: 18px; }
+.two h2 { font-size: 44px; }
 .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
 
 /* Home */
@@ -53,11 +55,8 @@ nav a.active { background: var(--gold); color: var(--black); font-weight: 600; }
 #ball { width: 72px; margin-top: 28px; position: relative; transition: transform .5s ease-out; }
 
 /* About */
-table { border-collapse: collapse; width: 100%; margin-top: 24px; }
+table { border-collapse: collapse; width: 100%; align-self: start; }
 th, td { text-align: left; padding: 10px 16px 10px 0; border-top: 1px solid #17110f55; }
-.photo { background: var(--burgundy); color: var(--cream); min-height: 380px; display: grid; place-items: center; border-bottom: 12px solid var(--gold); }
-.photo .todo, .thumb .todo { outline-color: var(--gold); }
-#about img { width: 100%; }
 
 /* Study */
 .schools { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
@@ -66,9 +65,8 @@ th, td { text-align: left; padding: 10px 16px 10px 0; border-top: 1px solid #171
 .result { font-size: 60px; color: var(--burgundy); }
 
 /* Work */
-.videos { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
-.thumb { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--burgundy); color: var(--cream); display: grid; place-items: center; font-size: 28px; margin-bottom: 14px; }
-.thumb.gold { background: var(--gold); color: var(--black); font-size: 64px; }
+.thumb { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--burgundy); color: var(--cream); display: grid; place-items: center; font-size: 64px; margin-bottom: 14px; }
+.thumb.black { background: var(--black); color: var(--gold); }
 summary { cursor: pointer; font-weight: 600; padding: 8px 0; }
 
 /* Buttons and form */
@@ -83,7 +81,7 @@ input, textarea { width: 100%; font: 18px Saira, Arial, sans-serif; padding: 10p
 
 /* Phones */
 @media (max-width: 760px) {
-  .columns, .three, .videos { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .columns, .two, .three { grid-template-columns: minmax(0, 1fr); gap: 36px; }
   .schools { grid-template-columns: 1fr 1fr; }
   .page { padding: 36px 5vw; }
   header { position: static; }
