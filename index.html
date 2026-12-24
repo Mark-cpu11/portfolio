@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mark Lowsan portfolio</title>
+<meta name="claude:search" content="Personal digital portfolio of a UTeM student with a football theme in burgundy, cream, black and gold. Visitors pick a page from the top menu or shoot a ball into a goal to open it. Pages: Home, About, Study, Skills, Work, Interests and Contact.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@800&family=Saira:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- A dashed outline (class="todo") means: still needs Mark's own words. Delete the class when done. -->
+
+<header>
+  <a class="logo" href="#home">Mark Lowsan</a>
+  <nav aria-label="Main menu">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#study">Study</a>
+    <a href="#skills">Skills</a>
+    <a href="#work">Work</a>
+    <a href="#interests">Interests</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section class="page" id="home">
+  <div class="intro">
+    <h1>Mark Lowsan</h1>
+    <p>I'm a second-year BITM student at UTeM. I play football, write code and design websites.</p>
+    <p><strong>Pick a spot in the goal to open a page.</strong></p>
+  </div>
+  <div class="pitch">
+    <div class="goal">
+      <a class="shot" href="#about">About</a>
+      <svg id="keeper" viewBox="0 0 120 190" aria-hidden="true">
+        <path d="M42 120 34 180M78 120l8 60" stroke="#f7edd8" stroke-width="18" stroke-linecap="round"/>
+        <path d="M36 62 14 22M84 62l22-40" stroke="#d4a437" stroke-width="17" stroke-linecap="round"/>
+        <path d="M32 54q28-12 56 0l-6 76H38z" fill="#d4a437"/>
+        <circle cx="60" cy="30" r="17" fill="#8a5a3a"/>
+        <path d="M43 28q0-19 17-19t17 19q-17-9-34 0z" fill="#17110f"/>
+        <circle cx="12" cy="17" r="11" fill="#fff"/><circle cx="108" cy="17" r="11" fill="#fff"/>
+      </svg>
+      <a class="shot" href="#skills">Skills</a>
+      <a class="shot" href="#study">Study</a>
+      <a class="shot" href="#work">Work</a>
+      <a class="shot" href="#interests">Interests</a>
+      <a class="shot" href="#contact">Contact</a>
+    </div>
+    <svg id="ball" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="47" fill="#fff" stroke="#17110f" stroke-width="4"/>
+      <path d="M50 30 69 44 62 66H38L31 44zM50 3 64 9 50 18 36 9zM95 40l1 18-11-3-3-13zM5 40l-1 18 11-3 3-13zM76 88l-15 7 1-13 11-5zM24 88l15 7-1-13-11-5z" fill="#17110f"/>
+      <path d="M50 18v12M82 42l-13 2M73 77 62 66M27 77l11-11M18 42l13 2" stroke="#17110f" stroke-width="4"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="page" id="about">
+  <h1>About me</h1>
+  <div class="columns">
+    <div>
+      <p class="big">I'm Mark Lowsan A/L Gunaseelan, a student at Universiti Teknikal Malaysia Melaka.</p>
+      <p>I chose BITM because it's fun to do.</p>
+      <p class="todo">Add what you enjoy most in the course, and what job or internship you want.</p>
+      <table>
+        <tr><th>Course</th><td>BITM</td></tr>
+        <tr><th>Year</th><td>Year 2, Semester 1</td></tr>
+        <tr><th>Phone</th><td>011-3543 0048</td></tr>
+        <tr><th>Instagram</th><td>marklowsan_1107</td></tr>
+        <tr><th>Email</th><td><a href="mailto:lowsanmark@gmail.com">lowsanmark@gmail.com</a></td></tr>
+      </table>
+    </div>
+    <!-- When you have a photo, replace this div with: <img src="me.jpg" alt="Mark Lowsan"> -->
+    <div class="photo"><span class="todo">Your photo</span></div>
+  </div>
+</section>
+
+<!-- STUDY -->
+<section class="page" id="study">
+  <h1>My studies</h1>
+  <ol class="schools">
+    <li class="current">
+      <h2>UTeM</h2>
+      <p>BITM, now in Year 2, Semester 1</p>
+      <p><span class="todo">Start year</span></p>
+    </li>
+    <li>
+      <h2>STPM</h2>
+      <p class="result">2.75</p>
+      <p>Kolej Tingkatan Enam Sultan Abdul Aziz</p>
+      <p><span class="todo">Years</span></p>
+    </li>
+    <li>
+      <h2>SPM</h2>
+      <p class="result">4A 5B</p>
+      <p>SMK Raja Muda Musa</p>
+      <p><span class="todo">Years</span></p>
+    </li>
+    <li>
+      <h2>UPSR</h2>
+      <p class="result">6A</p>
+      <p>SJK(T) Bestari Jaya</p>
+      <p><span class="todo">Years</span></p>
+    </li>
+  </ol>
+</section>
+
+<!-- SKILLS -->
+<section class="page" id="skills">
+  <h1>What I'm good at</h1>
+  <div class="three">
+    <article>
+      <h2>Playing football</h2>
+      <p class="todo">A real example: your team, position or a match you remember, and what it says about you.</p>
+    </article>
+    <article>
+      <h2>Writing code</h2>
+      <p class="todo">A real example: the languages you use and something you built.</p>
+    </article>
+    <article>
+      <h2>Designing websites</h2>
+      <p class="todo">A real example: a site you designed and who it was for.</p>
+    </article>
+  </div>
+</section>
+
+<!-- WORK: for a picture, replace <div class="thumb">...</div> with <img class="thumb" src="work1.jpg" alt="..."> 
+     For a video, use <video class="thumb" src="work1.mp4" controls></video> -->
+<section class="page" id="work">
+  <h1>My work</h1>
+  <div class="videos">
+    <article>
+      <div class="thumb gold">Portfolio</div>
+      <h2>This portfolio</h2>
+      <p>HCI project, UTeM</p>
+      <details>
+        <summary>Design choices</summary>
+        <p><strong>Consistency:</strong> the same menu and colours on every page.</p>
+        <p><strong>Feedback:</strong> the menu marks the page you are on, and the ball flies to the spot you pick.</p>
+        <p><strong>Error prevention:</strong> the contact form tells you what is missing.</p>
+      </details>
+    </article>
+    <article>
+      <div class="thumb"><span class="todo">Picture or video</span></div>
+      <h2><span class="todo">UTeM project</span></h2>
+      <p class="todo">What it is, the tools and your part</p>
+    </article>
+    <article>
+      <div class="thumb"><span class="todo">Picture or video</span></div>
+      <h2><span class="todo">UTeM project</span></h2>
+      <p class="todo">What it is, the tools and your part</p>
+    </article>
+    <article>
+      <div class="thumb"><span class="todo">Picture or video</span></div>
+      <h2><span class="todo">School or freelance work</span></h2>
+      <p class="todo">What it is, the tools and your part</p>
+    </article>
+  </div>
+</section>
+
+<!-- INTERESTS -->
+<section class="page" id="interests">
+  <h1>Off the pitch</h1>
+  <div class="columns">
+    <div>
+      <h2>Music</h2>
+      <p class="big">Tamil songs, Bruno Mars and Maroon 5</p>
+      <p>Tap the drums, or press 1, 2 and 3 on your keyboard.</p>
+      <div class="drums">
+        <button data-pitch="90">Low</button>
+        <button data-pitch="170">Mid</button>
+        <button data-pitch="320">High</button>
+      </div>
+    </div>
+    <div>
+      <h2>Mobile games</h2>
+      <p class="big">eFootball</p>
+      <p><span class="todo">Your team or best moment</span></p>
+      <p class="big">Mobile Legends: Bang Bang</p>
+      <p><span class="todo">Your main hero or role</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="page" id="contact">
+  <h1>Contact me</h1>
+  <div class="columns">
+    <div>
+      <p class="big">WhatsApp or call<br><a href="tel:+601135430048">011-3543 0048</a></p>
+      <p class="big">Instagram<br><a href="https://www.instagram.com/marklowsan_1107/">marklowsan_1107</a></p>
+      <p class="big">Email<br><a href="mailto:lowsanmark@gmail.com">lowsanmark@gmail.com</a></p>
+    </div>
+    <form id="form" novalidate>
+      <h2>Send me a WhatsApp</h2>
+      <label for="name">Your name</label>
+      <input id="name" autocomplete="name">
+      <label for="message">Message</label>
+      <textarea id="message" rows="4"></textarea>
+      <button>Prepare message</button>
+      <p id="reply" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
